@@ -1,7 +1,23 @@
-# 默认仅收录项目说明和源代码文档，避免误提交个人资料及 Word 临时文件
+# Word 文档仅收录说明书和源代码文档
 *.docx
 !安康引航-用户说明文档.docx
 !安康引航-源代码文档.docx
 ~$*
 *申请表*
 *协议书*
+
+# Visual Studio 本机配置和生成文件
+.vs/
+*.suo
+*.user
+[Bb]in/
+[Oo]bj/
+*.dll
+*.exe
+*.pdb
+
+# SuperMap 工作空间备份及数据源临时文件
+~*.smwu
+*.udd-journal
+*.udd-wal
+*.udd-shm
